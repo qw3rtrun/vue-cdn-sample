@@ -1,0 +1,27 @@
+{
+  "name": "vue-cdn-sample",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./dist/vue-cdn-sample.umd.cjs",
+  "module": "./dist/vue-cdn-sample.js",
+  "exports": {
+    ".": {
+      "import": "./dist/vue-cdn-sample.js",
+      "require": "./dist/vue-cdn-sample.umd.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
+}
