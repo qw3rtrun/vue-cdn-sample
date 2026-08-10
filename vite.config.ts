@@ -1,26 +1,29 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'path'
 
-export default defineConfig({
-  build: {
-    lib: {
-      // Could also be a dictionary or array of multiple entry points
-      entry: resolve(import.meta.dirname, 'src/main.ts'),
-      name: 'VueCdnSample',
-      // the proper extensions will be added
-      fileName: 'vue-cdn-sample',
-    },
-    rollupOptions: {
-      // make sure to externalize deps that shouldn't be bundled
-      // into your library
-      external: ['vue'],
-      output: {
-        // Provide global variables to use in the UMD build
-        // for externalized deps
-        globals: {
-          vue: 'Vue',
+export default defineConfig(({ mode }) => {
+  const isLib = mode === 'lib'
+
+  return {
+    base: './',
+    build: {
+      outDir: 'dist',
+      emptyOutDir: !isLib,
+      ...(isLib ? {
+        lib: {
+          entry: resolve(import.meta.dirname, 'src/main.ts'),
+          name: 'VueCdnSample',
+          fileName: 'vue-cdn-sample',
         },
-      },
+        rollupOptions: {
+          external: ['vue'],
+          output: {
+            globals: {
+              vue: 'Vue',
+            },
+          },
+        },
+      } : {}),
     },
-  },
+  }
 })
