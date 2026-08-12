@@ -15,4 +15,18 @@ describe('Counter.vue', () => {
     await button.trigger('click')
     expect(button.text()).toBe('Count is 2')
   })
+
+  it('should initialize counter to a given initialCount', async () => {
+    const wrapper = mount(Counter, {
+      props: {
+        initialCount: 5
+      }
+    })
+    const button = wrapper.find('button')
+
+    expect(button.text()).toBe('Count is 5')
+
+    await button.trigger('click')
+    expect(button.text()).toBe('Count is 6')
+  })
 })

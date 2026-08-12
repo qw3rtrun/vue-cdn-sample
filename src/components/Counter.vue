@@ -1,7 +1,14 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const count = ref(0)
+const props = defineProps({
+  initialCount: {
+    type: Number,
+    default: 0
+  }
+})
+
+const count = ref(props.initialCount)
 </script>
 
 <template>

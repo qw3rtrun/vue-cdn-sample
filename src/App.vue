@@ -5,6 +5,13 @@ import viteLogo from './assets/vite.svg'
 import vueLogo from './assets/vue.svg'
 import heroImg from './assets/hero.png'
 import icons from './assets/icons.svg'
+
+defineProps({
+  initialCount: {
+    type: Number,
+    default: 0
+  }
+})
 </script>
 
 <template>
@@ -19,7 +26,7 @@ import icons from './assets/icons.svg'
       <h1>Get started</h1>
       <p>Edit <code>src/App.vue</code> and save to test <code>HMR</code></p>
     </div>
-    <Counter />
+    <Counter :initial-count="initialCount" />
   </section>
 
   <div class="ticks"></div>

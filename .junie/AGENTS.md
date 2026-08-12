@@ -70,3 +70,14 @@ describe('Counter.vue', () => {
 
 ### Library Entry Point
 The library entry point is `src/main.ts`. When built as a library, it exports the `VueCdnSample` global.
+
+### Library Usage & Parameters
+When using the project as a library via CDN, you can pass initial parameters to the application by calling the `mountApp` function.
+
+```javascript
+// Example CDN usage
+VueCdnSample.mountApp('#app', { initialCount: 42 })
+```
+
+The root `App.vue` component accepts the following props:
+- `initialCount`: (Number) The starting value for the counter (defaults to 0).
