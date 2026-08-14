@@ -45,9 +45,6 @@ onMounted(async () => {
   <section id="next-steps">
     <div id="docs">
       <svg class="icon" role="presentation" aria-hidden="true">
-        <use :href="`${icons}#documentation-icon`"></use>
-      </svg>
-      <svg class="icon" role="presentation" aria-hidden="true">
         <use :href="`#documentation-icon`"></use>
       </svg>
       <h2>Documentation</h2>
@@ -75,29 +72,29 @@ onMounted(async () => {
     </div>
     <div id="social">
       <svg class="icon" role="presentation" aria-hidden="true">
-        <use :href="`${icons}#social-icon`"></use>
+        <use :href="`#social-icon`"></use>
       </svg>
       <h2>Connect with us</h2>
       <p>Join the Vite community</p>
       <ul>
         <li><a href="https://github.com/vitejs/vite" target="_blank">
           <svg class="button-icon" role="presentation" aria-hidden="true">
-            <use :href="`${icons}#github-icon`"></use>
+            <use :href="`#github-icon`"></use>
           </svg>
           GitHub</a></li>
         <li><a href="https://chat.vite.dev/" target="_blank">
           <svg class="button-icon" role="presentation" aria-hidden="true">
-            <use :href="`${icons}#discord-icon`"></use>
+            <use :href="`#discord-icon`"></use>
           </svg>
           Discord</a></li>
         <li><a href="https://x.com/vite_js" target="_blank">
           <svg class="button-icon" role="presentation" aria-hidden="true">
-            <use :href="`${icons}#x-icon`"></use>
+            <use :href="`#x-icon`"></use>
           </svg>
           X.com</a></li>
         <li><a href="https://bsky.app/profile/vite.dev" target="_blank">
           <svg class="button-icon" role="presentation" aria-hidden="true">
-            <use :href="`${icons}#bluesky-icon`"></use>
+            <use :href="`#bluesky-icon`"></use>
           </svg>
           Bluesky</a></li>
       </ul>
